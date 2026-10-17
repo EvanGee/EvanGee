@@ -153,6 +153,15 @@ content:
 
       # Project template
       - layout: top-middle
+        title: Stonksandbox - Practice stock trading!
+        quote: >
+          This is an app is an AI first attempt at developing a web application.  
+        description: | # this will include new lines to allow paragraphs
+          This app lets you practice stock trading. I attempted to gamify stock trading so people can have fun without the existential dread of losing all your money.
+        link: https://stonksandbox.com/
+
+      # Project template
+      - layout: top-middle
         title: multi-level feedback queue (MLFQ) simulation
         quote: >
           This is a simulation of a multilevel feedback queue.
