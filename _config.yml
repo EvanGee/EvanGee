@@ -59,7 +59,7 @@ about_content: | # this will include new lines to allow paragraphs
   I am fortunate to be able to work with some of the most talented engineers in the world. My favourite memory is working with the ASIC team
   In Silicon Valley during a 'bringup', when the global team was all together working to verify the quality of the newly manufactured chips. My
   contributions allowed us to scale the debug code to multiple projects, and my tools dramatically reduced our team's time spent on debugging our code.
-  To date I have enabled the debug components of 4 asics and will lead enabling debug on the 5th. 
+  To date I have enabled the debug subsystems of 4 asics and will lead enabling the debug subsystem on the 5th. 
 
 content:
 
