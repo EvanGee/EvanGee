@@ -55,11 +55,13 @@ about_content: | # this will include new lines to allow paragraphs
   Typescript, React, React-native, Golang, Java, and C for development purposes. In addition to development, I was able to help create a culture of learning, 
   kindness, and growth at Wyvern.
 
-  At Meta, I work on their AI hardware team, specifically RISCV AISCs (application specific integrated circuits).
-  I am fortunate to be able to work with some of the most talented engineers in the world. My favourite memory is working with the ASIC team
-  In Silicon Valley during a 'bringup', when the global team was all together working to verify the quality of the newly manufactured chips. My
-  contributions allowed us to scale the debug code to multiple projects, and my tools dramatically reduced our team's time spent on debugging our code.
-  To date I have enabled the debug subsystems of 4 asics and will lead enabling the debug subsystem on the 5th. 
+  At Meta, I work on the AI hardware team on RISC-V ASICs (application specific integrated circuits), where I have spent 2+ years
+  in SoC development, validation, and first-silicon bring-up. I am fortunate to work with some of the most talented engineers in the world.
+  My favourite memory is working with the ASIC team in Silicon Valley during a first-silicon bring-up, when the global team was together
+  verifying the newly manufactured chips. Working alongside RTL design, firmware, and systems teams, I reproduce and root-cause silicon
+  issues using JTAG-based debug tooling and GDB. My contributions allowed us to scale the debug code across multiple projects, and my tools
+  dramatically reduced our team's time spent on debugging. To date I have enabled the debug subsystems of 4 ASICs and will lead enabling
+  the debug subsystem on the 5th.
 
 content:
 
@@ -74,12 +76,19 @@ content:
         sub_title: Software Engineer
         caption: August 2024 - Present
         quote: >
-          AI ASIC (application specific integrated circuit) design verification, and development of debug subsystems.
+          AI ASIC (application specific integrated circuit) development, design verification, first-silicon bring-up, and RISC-V debug subsystems.
         description: | # this will include new lines to allow paragraphs
-          I currently work at Meta on their AI Hardware. I primarily work on their RISCV debug subsystem components. I work
-          closely with our suppliers and engineers to verify that our debug subsystem is working correctly. I also work
-          on developing tools like GDB integrations, performance visualizations and various related tools. 
-          
+          I work on Meta's AI hardware, focusing on the RISC-V debug subsystem across the ASIC lifecycle, from pre-silicon validation
+          through first-silicon bring-up. My main contributions are:
+            - Enabling and validating the debug subsystem on 4 ASICs, and leading debug subsystem enablement on the 5th.
+            - Participating in on-site first-silicon bring-up, verifying the functionality of newly manufactured chips alongside the global ASIC team.
+            - Working with RTL design, design verification, firmware, and systems teams, as well as external IP suppliers, to reproduce,
+            root-cause, and resolve silicon issues.
+            - Debugging silicon using JTAG interfaces and GDB integrations to halt cores, inspect registers and memory, and trace failures
+            back to hardware or firmware root causes.
+            - Building debug tooling (GDB integrations, performance visualizations, and related tools) that scaled across multiple projects and
+            dramatically reduced the team's time spent on debug.
+
       # Experience template
       - layout: top-middle
         title: Independent Contractor
@@ -123,7 +132,8 @@ content:
           Drawing on my expertise in storage area networks, I provided crucial support to customers encountering unexpected 
           issues with Dell products. I developed diagnostic scripts to efficiently identify and resolve complex bugs. 
           Additionally, I assisted Dell's customer service team in resolving intricate product-related issues, effectively 
-          saving both time and money.
+          saving both time and money. This included working with firmware and engineering teams to reproduce field issues in the lab
+          and analyzing logs and protocol traces to isolate root causes.
 
   - title: Education # Title for the section
     layout: list # Type of content section (list/text)
